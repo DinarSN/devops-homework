@@ -48,14 +48,14 @@ task5-portainer-1: он был создан из этого манифеста, 
 
 Ниже представлены скриншоты работы стека:
 
-![Интерфейс Portainer UI](img/01_portainer_ui.png)
+![Интерфейс Portainer UI](img/01_final_run.png)
 *Рис. 1: Интерфейс Portainer (стек nginx-stack поднят, контейнер в статусе Running).*
 
-![Запуск стека через docker compose up](img/02_compose_up.png)
+![Запуск стека через docker compose up](img/02_final_ps.png)
 *Рис. 2: Вывод команды docker compose up (видны предупреждения об устаревшем поле version, они не критичны).*
 
-![Список запущенных контейнеров](img/03_compose_ps.png)
+![Список запущенных контейнеров](img/03_final_logs.png)
 *Рис. 3: Статус контейнеров (docker ps) — все сервисы запущены.*
 
-![Логи контейнеров](img/04_compose_logs.png)
+![Логи контейнеров](img/04_final_errors.png)
 *Рис. 4: Логи сервисов (docker logs) — видны ошибки подключения к Registry, требующие донастройки.*
