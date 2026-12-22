@@ -122,16 +122,8 @@ Portainer доступен на `127.0.0.1:9000`. Через веб-интерф
 ![Push образа в свой registry и проверка curl](docker/task5/img/push_registry.png)
 ![Inspect контейнера в Portainer](docker/task5/img/portainer_inspect.png)
 
-Проверка страницы стека:
-
-![Страница «I will be DevOps Engineer!» на 127.0.0.1:9090](docker/task5/img/curl.png)
-
-### Orphan-сценарий
-
-При удалении службы из манифеста повторный `up -d` предупреждает об orphan-контейнере,
-флаг `--remove-orphans` убирает лишний контейнер, `down` корректно гасит стек.
-
-![Orphan warning, --remove-orphans и down](docker/task5/img/orphans.png)
+Работоспособность стека подтверждена на том же скриншоте: в нижней части виден
+`curl http://127.0.0.1:9090` с ответом «I will be DevOps Engineer!».
 
 ### Ответы на контрольные вопросы
 
@@ -163,5 +155,5 @@ devops-homework/
         ├── compose.yaml
         ├── docker-compose.yaml
         └── img/     include.png, portainer_admin.png, portainer_stack.png,
-                     portainer_inspect.png, push_registry.png, curl.png, orphans.png
+                     portainer_inspect.png, push_registry.png
 ```
